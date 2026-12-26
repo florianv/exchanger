@@ -291,6 +291,7 @@ $service = new NationalBankOfRomania();
 | `european_central_bank`               | `Exchanger\Service\EuropeanCentralBank`             | EUR            | *              | Yes        |
 | `national_bank_of_denmark`            | `Exchanger\Service\NationalBankOfDenmark`           | (limited list) | (limited list) | Yes        |
 | `national_bank_of_georgia`            | `Exchanger\Service\NationalBankOfGeorgia`           | *              | GEL            | Yes        |
+| `national_bank_of_poland`             | `Exchanger\Service\NationalBankOfPoland`            | * / PLN        | PLN / *        | Yes        |
 | `national_bank_of_romania`            | `Exchanger\Service\NationalBankOfRomania`           | (limited list) | (limited list) | Yes        |
 | `national_bank_of_republic_belarus`   | `Exchanger\Service\NationalBankOfRepublicBelarus`   | *              | BYN            | Yes        |
 | `national_bank_of_ukraine`            | `Exchanger\Service\NationalBankOfUkraine`           | *              | UAH            | Yes        |
