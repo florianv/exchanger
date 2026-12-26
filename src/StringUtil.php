@@ -78,6 +78,10 @@ final class StringUtil
             throw new \RuntimeException('Unable to parse JSON data: ' . ($jsonErrors[$last] ?? 'Unknown error'));
         }
 
+        if (!\is_array($data)) {
+            throw new \RuntimeException('Unable to parse JSON data: expected an array or an object, got ' . get_debug_type($data));
+        }
+
         return $data;
     }
 }
