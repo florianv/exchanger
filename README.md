@@ -159,6 +159,7 @@ Exchanger ships 30+ exchange rate provider implementations. Each is registered i
 | European Central Bank                      | `european_central_bank`               | EUR            | *              | Yes        |
 | National Bank of Denmark                   | `national_bank_of_denmark`            | (limited list) | (limited list) | Yes        |
 | National Bank of Georgia                   | `national_bank_of_georgia`            | *              | GEL            | Yes        |
+| National Bank of Poland                    | `national_bank_of_poland`             | * / PLN        | PLN / *        | Yes        |
 | National Bank of Romania                   | `national_bank_of_romania`            | (limited list) | (limited list) | Yes        |
 | National Bank of the Republic of Belarus   | `national_bank_of_republic_belarus`   | *              | BYN            | Yes        |
 | National Bank of Ukraine                   | `national_bank_of_ukraine`            | *              | UAH            | Yes        |
