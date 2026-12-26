@@ -27,10 +27,11 @@ jobs:
           php-version: '8.4'
           coverage: none
 
-      - name: Install dependencies
-        uses: ramsey/composer-install@v3
-        with:
-          dependency-versions: highest
+      # Not in require-dev: its PHP requirement is stricter than the library's.
+      - name: Install BC Check
+        run: |
+          mkdir "$RUNNER_TEMP/bc-check"
+          composer require --no-interaction --no-progress --working-dir="$RUNNER_TEMP/bc-check" "roave/backward-compatibility-check:^8.20"
 
       - name: Run BC Check
-        run: vendor/bin/roave-backward-compatibility-check
+        run: $RUNNER_TEMP/bc-check/vendor/bin/roave-backward-compatibility-check
