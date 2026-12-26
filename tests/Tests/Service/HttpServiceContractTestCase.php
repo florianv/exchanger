@@ -213,6 +213,7 @@ abstract class HttpServiceContractTestCase extends ServiceTestCase
         yield 'empty body' => [''];
         yield 'HTML page' => ['<html><body>Maintenance</body></html>'];
         yield 'truncated JSON' => ['{"rates": {'];
+        yield 'JSON null' => ['null'];
     }
 
     protected function createServiceRespondingWith(int $statusCode, string $body): ExchangeRateService

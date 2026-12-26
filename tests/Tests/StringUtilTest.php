@@ -16,6 +16,7 @@ namespace Exchanger\Tests;
 use Exchanger\StringUtil;
 use PHPUnit\Framework\TestCase;
 use PHPUnit\Framework\Attributes\Test;
+use PHPUnit\Framework\Attributes\TestWith;
 
 final class StringUtilTest extends TestCase
 {
@@ -47,5 +48,15 @@ final class StringUtilTest extends TestCase
     {
         $this->expectException(\RuntimeException::class);
         StringUtil::jsonToArray('/');
+    }
+
+    #[Test]
+    #[TestWith(['null', 'null'])]
+    #[TestWith(['false', 'bool'])]
+    #[TestWith(['"error"', 'string'])]
+    public function it_throws_an_exception_when_the_json_is_not_an_array_or_an_object(string $json, string $type): void
+    {
+        $this->expectExceptionObject(new \RuntimeException('Unable to parse JSON data: expected an array or an object, got ' . $type));
+        StringUtil::jsonToArray($json);
     }
 }
